@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda — NusaData</title>
+<meta name="description" content="NusaData — Potret Angka Negeri. Statistik nasional Indonesia: populasi, ekonomi, ketenagakerjaan, kesehatan, dan pendidikan, dari sumber resmi.">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <a class="logo" href="#beranda">Nusa<span>Data</span></a>
+  <nav aria-label="Navigasi utama">
+    <a href="#beranda" data-nav="beranda">Beranda</a>
+    <a href="#populasi" data-nav="populasi">Populasi</a>
+    <a href="#ekonomi" data-nav="ekonomi">Ekonomi</a>
+    <a href="#ketenagakerjaan" data-nav="ketenagakerjaan">Ketenagakerjaan</a>
+    <a href="#kesehatan" data-nav="kesehatan">Kesehatan &amp; Pendidikan</a>
+    <a href="#sumber" data-nav="sumber">Sumber</a>
+  </nav>
+</header>
+
+<main>
+  <!-- BERANDA -->
+  <section class="page" id="beranda">
+    <div class="hero">
+      <h1>Potret Angka Negeri</h1>
+      <p>NusaData menyajikan angka-angka resmi tentang Indonesia — penduduk, ekonomi, pekerjaan, kesehatan, dan pendidikan — dalam satu tempat yang mudah dibaca.</p>
+      <p class="catatan">Data terakhir: November 2026</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Populasi</div><div class="nilai">281,6 jt</div><div class="sumber">BPS, pertengahan 2024</div></div>
+      <div class="kpi"><div class="label">PDB</div><div class="nilai">US$1,40 triliun</div><div class="sumber">World Bank, 2024</div></div>
+      <div class="kpi"><div class="label">Tingkat Pengangguran Terbuka</div><div class="nilai">4,76%</div><div class="sumber">BPS, Feb 2025</div></div>
+      <div class="kpi"><div class="label">Indeks Pembangunan Manusia</div><div class="nilai">75,02</div><div class="sumber">BPS, 2024</div></div>
+    </div>
+    <div class="card">
+      <p class="chart-title">PDB Indonesia 2015–2024 (miliar US$)</p>
+      <div class="chart-wrap"><canvas class="chart mini" id="chart-pdb-mini"></canvas></div>
+      <p class="sumber">Sumber: World Bank — World Development Indicators / MFMOD, 2015–2024</p>
+    </div>
+    <h2>Jelajahi data</h2>
+    <div class="explore-grid">
+      <a class="explore" href="#populasi"><h3>Populasi</h3><div class="angka">281,6 jt jiwa</div><p>Penduduk terbanyak ke-4 di dunia, dengan pertumbuhan yang terus melambat.</p></a>
+      <a class="explore" href="#ekonomi"><h3>Ekonomi</h3><div class="angka">US$1,40 triliun</div><p>PDB tumbuh 5,03% pada 2024; PDB per kapita mencapai US$4.925.</p></a>
+      <a class="explore" href="#ketenagakerjaan"><h3>Ketenagakerjaan</h3><div class="angka">153,05 jt</div><p>Angkatan kerja Februari 2025, dengan TPT 4,76%.</p></a>
+      <a class="explore" href="#kesehatan"><h3>Kesehatan &amp; Pendidikan</h3><div class="angka">75,02</div><p>IPM 2024 naik 0,63 poin; umur harapan hidup 74,15 tahun.</p></a>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Pembaruan terakhir</h2>
+      <ul class="update-list">
+        <li><span>PDB tumbuh 5,03% pada 2024</span><span class="src">BPS, 2024</span></li>
+        <li><span>TPT turun ke 4,76% pada Feb 2025</span><span class="src">BPS, Feb 2025</span></li>
+        <li><span>IPM naik ke 75,02 pada 2024</span><span class="src">BPS, 2024</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- POPULASI -->
+  <section class="page" id="populasi">
+    <h1>Populasi</h1>
+    <p class="lede">Jumlah dan laju pertumbuhan penduduk Indonesia, 2015–2024.</p>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Jumlah penduduk</div><div class="nilai">281,6 jt</div><div class="sumber">BPS, pertengahan 2024</div></div>
+      <div class="kpi"><div class="label">Laju pertumbuhan</div><div class="nilai">1,04%</div><div class="sumber">BPS, 2024</div></div>
+      <div class="kpi"><div class="label">Peringkat dunia</div><div class="nilai">ke-4</div><div class="sumber">Penduduk terbanyak di dunia</div></div>
+      <div class="kpi"><div class="label">Penduduk 2023</div><div class="nilai">278,7 jt</div><div class="sumber">BPS, pertengahan 2023</div></div>
+    </div>
+    <div class="card">
+      <p class="chart-title">Jumlah penduduk 2015–2024 (juta jiwa)</p>
+      <div class="chart-wrap"><canvas class="chart" id="chart-penduduk"></canvas></div>
+      <p class="sumber">Sumber: World Bank — World Development Indicators, 2015–2024</p>
+    </div>
+    <div class="card">
+      <p class="chart-title">Laju pertumbuhan penduduk per tahun 2015–2024 (%)</p>
+      <div class="chart-wrap"><canvas class="chart" id="chart-laju"></canvas></div>
+      <p class="sumber">Sumber: World Bank — World Development Indicators, 2015–2024</p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Penduduk pertengahan tahun</h2>
+      <table>
+        <thead><tr><th>Tahun</th><th>Penduduk (juta jiwa)</th></tr></thead>
+        <tbody>
+          <tr><td>2022</td><td>275,8</td></tr>
+          <tr><td>2023</td><td>278,7</td></tr>
+          <tr><td>2024</td><td>281,6</td></tr>
+        </tbody>
+      </table>
+      <p class="sumber">Sumber: BPS — Proyeksi Penduduk / Statistik Indonesia 2024</p>
+    </div>
+    <p class="penjelas">Indonesia adalah negara dengan penduduk terbanyak ke-4 di dunia. Laju pertumbuhan penduduk terus melambat, dari 1,1% pada 2015 menjadi 0,8% pada 2024, sementara penduduk usia kerja masih menjadi kelompok dominan.</p>
+  </section>
+
+  <!-- EKONOMI -->
+  <section class="page" id="ekonomi">
+    <h1>Ekonomi</h1>
+    <p class="lede">PDB, pertumbuhan, PDB per kapita, dan inflasi Indonesia, 2015–2024.</p>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">PDB</div><div class="nilai">US$1,40 triliun</div><div class="sumber">World Bank, 2024</div></div>
+      <div class="kpi"><div class="label">Pertumbuhan PDB</div><div class="nilai">5,03%</div><div class="sumber">BPS, 2024</div></div>
+      <div class="kpi"><div class="label">PDB per kapita</div><div class="nilai">US$4.925</div><div class="sumber">World Bank, 2024</div></div>
+      <div class="kpi"><div class="label">Inflasi</div><div class="nilai">1,57%</div><div class="sumber">BPS, Des 2024</div></div>
+    </div>
+    <div class="card">
+      <p class="chart-title">PDB 2015–2024 (miliar US$)</p>
+      <div class="chart-wrap"><canvas class="chart" id="chart-pdb"></canvas></div>
+      <p class="sumber">Sumber: World Bank — World Development Indicators / MFMOD, 2015–2024</p>
+    </div>
+    <div class="card">
+      <p class="chart-title">Pertumbuhan PDB 2015–2024 (% per tahun)</p>
+      <div class="chart-wrap"><canvas class="chart" id="chart-tumbuh"></canvas></div>
+      <p class="sumber">Sumber: World Bank — World Development Indicators; 2024: BPS</p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Detail tahun</h2>
+      <div class="controls">
+        <label for="tahun">Pilih tahun:</label>
+        <select id="tahun">
+          <option value="2015">2015</option>
+          <option value="2016">2016</option>
+          <option value="2017">2017</option>
+          <option value="2018">2018</option>
+          <option value="2019">2019</option>
+          <option value="2020">2020</option>
+          <option value="2021">2021</option>
+          <option value="2022">2022</option>
+          <option value="2023">2023</option>
+          <option value="2024" selected>2024</option>
+        </select>
+      </div>
+      <div class="detail-grid" id="detail-tahun">
+        <div class="detail"><div class="label">PDB</div><div class="nilai" id="d-pdb">US$1.396,3 miliar</div></div>
+        <div class="detail"><div class="label">PDB per kapita</div><div class="nilai" id="d-kapita">US$4.925,4</div></div>
+        <div class="detail"><div class="label">Pertumbuhan PDB</div><div class="nilai" id="d-tumbuh">5,03%</div></div>
+      </div>
+      <p class="sumber">Sumber: World Bank — World Development Indicators / MFMOD; pertumbuhan 2024: BPS</p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">PDB per kapita 2015–2024 (US$)</h2>
+      <table>
+        <thead><tr><th>Tahun</th><th>PDB per kapita (US$)</th></tr></thead>
+        <tbody id="tabel-kapita"></tbody>
+      </table>
+      <p class="sumber">Sumber: World Bank — World Development Indicators / MFMOD, 2015–2024</p>
+    </div>
+    <p class="penjelas">PDB Indonesia naik dari US$860,9 miliar pada 2015 menjadi US$1.396,3 miliar pada 2024, dengan satu-satunya kontraksi pada 2020 sebesar −2,1% saat pandemi. PDB per kapita ikut naik dari US$3.288,2 menjadi US$4.925,4 dalam periode yang sama, sementara inflasi Desember 2024 tercatat 1,57%.</p>
+  </section>
+
+  <!-- KETENAGAKERJAAN -->
+  <section class="page" id="ketenagakerjaan">
+    <h1>Ketenagakerjaan</h1>
+    <p class="lede">Angkatan kerja, penduduk bekerja, dan pengangguran — hasil Sakernas Februari.</p>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Angkatan kerja</div><div class="nilai">153,05 jt</div><div class="sumber">BPS, Feb 2025</div></div>
+      <div class="kpi"><div class="label">Bekerja</div><div class="nilai">145,77 jt</div><div class="sumber">BPS, Feb 2025</div></div>
+      <div class="kpi"><div class="label">TPT</div><div class="nilai">4,76%</div><div class="sumber">BPS, Feb 2025</div></div>
+      <div class="kpi"><div class="label">TPAK</div><div class="nilai">70,63%</div><div class="sumber">BPS, Feb 2025</div></div>
+    </div>
+    <div class="card">
+      <p class="chart-title" id="judul-grafik-kerja">Tingkat Pengangguran Terbuka Februari 2020–2025 (%)</p>
+      <div class="controls">
+        <div class="switcher" role="group" aria-label="Pilih indikator">
+          <button type="button" data-indikator="tpt" class="active">TPT</button>
+          <button type="button" data-indikator="angkatan">Angkatan kerja</button>
+          <button type="button" data-indikator="bekerja">Bekerja</button>
+        </div>
+      </div>
+      <div class="chart-wrap"><canvas class="chart" id="chart-kerja"></canvas></div>
+      <p class="sumber">Sumber: BPS — Keadaan Ketenagakerjaan Indonesia Februari 2025</p>
+    </div>
+    <div class="card">
+      <p class="chart-title">Penduduk bekerja, Februari 2022–2025 (juta orang)</p>
+      <div class="chart-wrap"><canvas class="chart" id="chart-bekerja"></canvas></div>
+      <p class="sumber">Sumber: BPS — Keadaan Ketenagakerjaan Indonesia Februari 2025</p>
+    </div>
+    <p class="penjelas">Pengangguran terus turun, dari 5,83% pada Februari 2022 menjadi 4,76% pada Februari 2025. Pada Februari 2025 terdapat 7,28 juta penganggur dari 216,79 juta penduduk usia kerja, dan TPAK 70,63% menjadi yang tertinggi dalam belasan tahun. Upah rata-rata buruh tercatat Rp3,09 juta per bulan.</p>
+  </section>
+
+  <!-- KESEHATAN & PENDIDIKAN -->
+  <section class="page" id="kesehatan">
+    <h1>Kesehatan &amp; Pendidikan</h1>
+    <p class="lede">Umur harapan hidup, lama sekolah, IPM, serta kesehatan ibu dan anak.</p>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Umur harapan hidup</div><div class="nilai">74,15 thn</div><div class="sumber">BPS, 2024</div></div>
+      <div class="kpi"><div class="label">Rata-rata lama sekolah</div><div class="nilai">8,85 thn</div><div class="sumber">BPS, 2024</div></div>
+      <div class="kpi"><div class="label">Harapan lama sekolah</div><div class="nilai">13,21 thn</div><div class="sumber">BPS, 2024</div></div>
+      <div class="kpi"><div class="label">IPM</div><div class="nilai">75,02</div><div class="sumber">BPS, 2024</div></div>
+      <div class="kpi"><div class="label">Angka Kematian Ibu</div><div class="nilai">173</div><div class="sumber">UN MMEIG, 2020 — per 100.000 kelahiran hidup</div></div>
+      <div class="kpi"><div class="label">Angka Kematian Bayi</div><div class="nilai">14,1</div><div class="sumber">BPS — SUPAS, 2025 — per 1.000 kelahiran hidup</div></div>
+    </div>
+    <div class="card">
+      <p class="chart-title">IPM dan komponennya, 2020 vs 2024</p>
+      <div class="chart-wrap"><canvas class="chart" id="chart-ipm"></canvas></div>
+      <p class="sumber">Sumber: BPS — Indeks Pembangunan Manusia 2024. Batang abu-abu: 2020; batang teal: 2024.</p>
+    </div>
+    <p class="penjelas">IPM Indonesia naik 0,63 poin menjadi 75,02 pada 2024, didorong umur harapan hidup 74,15 tahun dan harapan lama sekolah 13,21 tahun. Namun rata-rata lama sekolah baru 8,85 tahun — setara kelas 3 SMP — dan pengeluaran riil per kapita yang disesuaikan tercatat Rp12,34 juta per tahun.</p>
+  </section>
+
+  <!-- SUMBER -->
+  <section class="page" id="sumber">
+    <h1>Sumber</h1>
+    <p class="lede">Semua angka di situs ini berasal dari publikasi berikut. Tahun acuan tiap indikator tercantum di kartunya masing-masing.</p>
+    <div class="card">
+      <ul class="sumber-list">
+        <li><strong>BPS</strong> — Indeks Pembangunan Manusia 2024 (IPM, umur harapan hidup, harapan lama sekolah, rata-rata lama sekolah, pengeluaran riil per kapita).</li>
+        <li><strong>BPS</strong> — Keadaan Ketenagakerjaan Indonesia Februari 2025, Berita Resmi Statistik No. 44/05/Th. XXVIII (TPT, angkatan kerja, penduduk bekerja, TPAK, penduduk usia kerja, penganggur, upah rata-rata buruh).</li>
+        <li><strong>BPS</strong> — Proyeksi Penduduk / Statistik Indonesia 2024 (penduduk pertengahan tahun 2022–2024, laju pertumbuhan 2024).</li>
+        <li><strong>World Bank</strong> — World Development Indicators / MFMOD (PDB, PDB per kapita, populasi, dan pertumbuhan 2015–2024).</li>
+        <li><strong>UN MMEIG</strong> — Estimasi kematian ibu 2020 (angka kematian ibu 173 per 100.000 kelahiran hidup).</li>
+        <li><strong>BPS</strong> — SUPAS 2025 (angka kematian bayi 14,1 per 1.000 kelahiran hidup).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Catatan metode</h2>
+      <p>Angka dibulatkan untuk tampilan; tahun acuan tiap indikator tercantum di kartunya. Tidak ada angka proyeksi yang disajikan sebagai angka resmi.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>NusaData</strong> — Potret Angka Negeri<br>
+  Data: BPS, World Bank, UN — disajikan ulang oleh NusaData<br>
+  2026
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
